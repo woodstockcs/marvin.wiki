@@ -14,3 +14,5 @@ then instead of drawing your triangle, scheme simply prints
 Wrap your function call (name and arguments) in parentheses, like this:
 
     (triangle 200 "solid" "turquoise")
+
+***
