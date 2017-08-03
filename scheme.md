@@ -1,6 +1,5 @@
-
+***
 ### scheme prints the function name instead of running the function
-
 #### symptom
 If you're trying to draw a triangle and you write
 
